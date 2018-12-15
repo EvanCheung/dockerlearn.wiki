@@ -9,6 +9,7 @@ Install:
  * Windows 10 64bit  
  * Virtualization should be enabled 
  * 4GB+ RAM needed   
+_Paused by windows version_
 2. content
  * Docker Engine  
  * Docker CLI Client  
