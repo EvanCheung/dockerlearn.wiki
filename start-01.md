@@ -13,3 +13,6 @@ docker container ls
 docker tag  -- 给image设置标签 （一个image可以设置多个标签，这些标签所显示的属性除了ID其它都是一致的。）   
 docker stack deploy -c  --可以看到image的多个复制版本，可以进行load-balance等等  
 
+必须在Dockerfile中配置好信息  
+Flask : python 的一个流行的框架  
+使用python制作的一个hello world应用  。  
